@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>И это только начало</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #110a16;
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+        }
+
+        .container {
+            background: #1f1227;
+            border-radius: 40px;
+            padding: 50px 30px 40px;
+            max-width: 600px;
+            width: 100%;
+            border: 1px solid #3c2647;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(181, 122, 201, 0.15), transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .back-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: #2d1335;
+            border: 1px solid #6a3b7a;
+            color: #f3d9ff;
+            font-size: 14px;
+            padding: 8px 16px;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            font-weight: 500;
+            z-index: 2;
+        }
+        .back-btn:hover {
+            background: #6a3b7a;
+        }
+
+        .icon {
+            font-size: 64px;
+            margin-bottom: 16px;
+            display: block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            color: #f3d9ff;
+            font-size: 32px;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+        }
+
+        .sub {
+            color: #b380cc;
+            font-size: 16px;
+            letter-spacing: 3px;
+            margin-bottom: 28px;
+            font-weight: 300;
+        }
+
+        .final-text {
+            font-size: 20px;
+            line-height: 1.8;
+            color: #f0e6f5;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .final-text span {
+            color: #d9a3e8;
+            font-weight: 400;
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: #6a3b7a;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+
+        .signature {
+            font-size: 18px;
+            color: #b77fd0;
+            letter-spacing: 4px;
+            font-weight: 300;
+            margin-top: 10px;
+        }
+
+        .btn {
+            background: #6a3b7a;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 60px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 20px rgba(106, 59, 122, 0.3);
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #8a4fa0;
+            transform: scale(1.02);
+            box-shadow: 0 0 30px #8a4fa0;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #6a4d78;
+            font-size: 14px;
+        }
+
+        .heart {
+            color: #e07c9e;
+            display: inline-block;
+            animation: pulse 1.8s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a href="gallery.html" class="back-btn">← Назад</a>
+
+    <span class="icon">🌅</span>
+
+    <h1>И это только начало</h1>
+    <div class="sub">✧ финал, который не финал ✧</div>
+
+    <div class="final-text">
+        Заюшенька мы прошли через многое,<br />
+        и я уже не представляю свою жизнь<br />
+        без твоей милашной мордашечки.<br /><br />
+
+        <span>Ты — не просто человек,</span><br />
+        ты — место, где я хочу быть.<br /><br />
+
+        Спасибо, что ты есть.<br />
+        Спасибо, что ты — <span>моя</span>.
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="signature">Всегда твой, Макси</div>
+
+    <button class="btn" id="finalBtn">💫 Вернуться в начало</button>
+
+    <div class="footer">
+        <span class="heart">❤️</span> Люблю. Целую. Обнимаю. <span class="heart">❤️</span>
+    </div>
+</div>
+
+<script>
+    document.getElementById('finalBtn').addEventListener('click', function() {
+        window.location.href = 'index.html';
+    });
+</script>
+
+</body>
+</html>
